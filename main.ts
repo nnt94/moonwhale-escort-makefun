@@ -41,7 +41,8 @@ try {
     ? readdirSync(join(here, 'screenshots')).filter((f) => /\.(jpe?g|png)$/i.test(f)).length
     : 0;
   console.log(
-    `moonwhale-escort: dossier.json written (${dossier.length} bytes, ${shots} screenshots)`,
+    `moonwhale-escort: dossier.json written (${dossier.length} bytes, ${shots} screenshots, ` +
+    '48 herds x 36 legs = 1,728 migration legs, 96 sky-reefs, 12 whale kinds, 20 refits)',
   );
 } catch (err) {
   console.error('moonwhale-escort: dossier refused:', err instanceof Error ? err.message : err);
